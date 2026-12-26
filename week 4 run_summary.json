@@ -1,0 +1,116 @@
+{
+  "Cost-first": {
+    "open_dcs": [
+      "Delhi NCR DC",
+      "Nagpur DC"
+    ],
+    "monthly_demand": {
+      "Delhi NCR": 230.0,
+      "Jaipur": 160.0,
+      "Lucknow": 190.0,
+      "Bhopal": 145.0,
+      "Hyderabad": 250.0,
+      "Ahmedabad": 180.0
+    },
+    "operating_cost_inr": 10638025.0,
+    "time_hours": 9370.0,
+    "time_penalty_inr": 0.0,
+    "objective_value_inr": 10638025.0,
+    "average_delivery_hours": {
+      "Delhi NCR": 3.0,
+      "Jaipur": 8.40625,
+      "Lucknow": 8.0,
+      "Bhopal": 7.0,
+      "Hyderabad": 12.0,
+      "Ahmedabad": 10.0
+    },
+    "solver_status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "mip_gap": 0.0
+  },
+  "Balanced baseline": {
+    "open_dcs": [
+      "Delhi NCR DC",
+      "Nagpur DC"
+    ],
+    "monthly_demand": {
+      "Delhi NCR": 230.0,
+      "Jaipur": 160.0,
+      "Lucknow": 190.0,
+      "Bhopal": 145.0,
+      "Hyderabad": 250.0,
+      "Ahmedabad": 180.0
+    },
+    "operating_cost_inr": 10638024.99999999,
+    "time_hours": 9370.000000000013,
+    "time_penalty_inr": 187400.00000000026,
+    "objective_value_inr": 10825424.99999999,
+    "average_delivery_hours": {
+      "Delhi NCR": 3.0,
+      "Jaipur": 8.406250000000057,
+      "Lucknow": 8.0,
+      "Bhopal": 7.0,
+      "Hyderabad": 12.0,
+      "Ahmedabad": 10.00000000000002
+    },
+    "solver_status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "mip_gap": 0.0
+  },
+  "Service-priority": {
+    "open_dcs": [
+      "Jaipur DC",
+      "Nagpur DC",
+      "Hyderabad DC"
+    ],
+    "monthly_demand": {
+      "Delhi NCR": 230.0,
+      "Jaipur": 160.0,
+      "Lucknow": 190.0,
+      "Bhopal": 145.0,
+      "Hyderabad": 250.0,
+      "Ahmedabad": 180.0
+    },
+    "operating_cost_inr": 10754150.0,
+    "time_hours": 7315.0,
+    "time_penalty_inr": 146300.0,
+    "objective_value_inr": 10900450.0,
+    "average_delivery_hours": {
+      "Delhi NCR": 8.956521739130435,
+      "Jaipur": 3.0,
+      "Lucknow": 6.368421052631579,
+      "Bhopal": 7.0,
+      "Hyderabad": 3.0,
+      "Ahmedabad": 10.0
+    },
+    "solver_status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "mip_gap": 0.0
+  },
+  "Demand surge +15%": {
+    "open_dcs": [
+      "Delhi NCR DC",
+      "Jaipur DC",
+      "Hyderabad DC"
+    ],
+    "monthly_demand": {
+      "Delhi NCR": 264.5,
+      "Jaipur": 184.0,
+      "Lucknow": 218.49999999999997,
+      "Bhopal": 166.75,
+      "Hyderabad": 287.5,
+      "Ahmedabad": 206.99999999999997
+    },
+    "operating_cost_inr": 12298703.75,
+    "time_hours": 8677.5,
+    "time_penalty_inr": 173550.0,
+    "objective_value_inr": 12472253.75,
+    "average_delivery_hours": {
+      "Delhi NCR": 3.0,
+      "Jaipur": 3.0,
+      "Lucknow": 8.0,
+      "Bhopal": 13.418290854572714,
+      "Hyderabad": 3.0,
+      "Ahmedabad": 12.0
+    },
+    "solver_status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "mip_gap": 0.0
+  }
+}

@@ -1,0 +1,13 @@
+supplier,distribution_centre,inbound_freight_cost_inr_per_unit,inbound_lane_capacity_units_per_month
+North Supplier,Delhi NCR DC,100,440
+North Supplier,Jaipur DC,300,350
+North Supplier,Nagpur DC,500,260
+North Supplier,Hyderabad DC,850,180
+West Supplier,Delhi NCR DC,750,280
+West Supplier,Jaipur DC,550,350
+West Supplier,Nagpur DC,400,380
+West Supplier,Hyderabad DC,750,200
+South Supplier,Delhi NCR DC,900,180
+South Supplier,Jaipur DC,700,200
+South Supplier,Nagpur DC,550,300
+South Supplier,Hyderabad DC,150,430

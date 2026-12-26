@@ -1,0 +1,7 @@
+parameter,value,units_or_definition,notes
+planning_horizon,1 month,Monthly planning period,"All demand, capacity and flow values are monthly."
+flow_unit,pallet-equivalent unit,Pallet-equivalent unit,Continuous planning units; not necessarily indivisible physical pallets.
+currency,INR,Indian rupees,All monetary inputs are illustrative synthetic values.
+baseline_time_value,20.0,INR per pallet-hour,Monetized delivery-time penalty in the objective function.
+max_open_distribution_centres,3,Number of sites,Upper limit on the number of facilities opened.
+dataset_type,Synthetic / hypothetical,Data provenance,Created for an academic optimization case study; not observed company data.

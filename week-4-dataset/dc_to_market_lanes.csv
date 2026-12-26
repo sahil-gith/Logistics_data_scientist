@@ -1,0 +1,25 @@
+distribution_centre,market,outbound_freight_cost_inr_per_unit,transit_time_hours,outbound_lane_capacity_units_per_month
+Delhi NCR DC,Delhi NCR,120,3,400
+Delhi NCR DC,Jaipur,400,7,250
+Delhi NCR DC,Lucknow,500,8,250
+Delhi NCR DC,Bhopal,750,15,220
+Delhi NCR DC,Hyderabad,1350,30,100
+Delhi NCR DC,Ahmedabad,1000,22,180
+Jaipur DC,Delhi NCR,420,7,180
+Jaipur DC,Jaipur,110,3,300
+Jaipur DC,Lucknow,350,6,250
+Jaipur DC,Bhopal,550,10,220
+Jaipur DC,Hyderabad,1250,27,100
+Jaipur DC,Ahmedabad,600,12,220
+Nagpur DC,Delhi NCR,850,16,180
+Nagpur DC,Jaipur,600,12,180
+Nagpur DC,Lucknow,700,13,180
+Nagpur DC,Bhopal,380,7,300
+Nagpur DC,Hyderabad,650,12,300
+Nagpur DC,Ahmedabad,550,10,300
+Hyderabad DC,Delhi NCR,1450,30,100
+Hyderabad DC,Jaipur,1250,26,100
+Hyderabad DC,Lucknow,1350,27,100
+Hyderabad DC,Bhopal,700,14,220
+Hyderabad DC,Hyderabad,130,3,450
+Hyderabad DC,Ahmedabad,850,17,180
